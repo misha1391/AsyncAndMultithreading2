@@ -1,0 +1,14 @@
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\bin\Debug\net10.0\AsyncAndMultithreading2.exe
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\bin\Debug\net10.0\AsyncAndMultithreading2.deps.json
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\bin\Debug\net10.0\AsyncAndMultithreading2.runtimeconfig.json
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\bin\Debug\net10.0\AsyncAndMultithreading2.dll
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\bin\Debug\net10.0\AsyncAndMultithreading2.pdb
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.AssemblyInfoInputs.cache
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.AssemblyInfo.cs
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.csproj.CoreCompileInputs.cache
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.dll
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\refint\AsyncAndMultithreading2.dll
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.pdb
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\AsyncAndMultithreading2.genruntimeconfig.cache
+C:\Users\misha\OneDrive\Рабочий стол\TOP\С#\AsyncAndMultithreading2\obj\Debug\net10.0\ref\AsyncAndMultithreading2.dll
