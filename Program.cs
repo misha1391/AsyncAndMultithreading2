@@ -169,6 +169,9 @@ namespace AsyncAndMultithreading2
             #if task3
 
             var ct = new CancellationToken();
+
+            var test = new CancellationTokenSource();
+            test.CancelAfter(2000);
             
             var tasks = new List<Task<byte[]>>();
 
